@@ -7,7 +7,7 @@ spring:
 
   # ── Database ─────────────────────────────────────────────────────────────────
   datasource:
-    url: jdbc:postgresql://localhost:5433/outbox_inventory_db   # port 5433 — separate DB from Order Service
+    url: jdbc:postgresql://localhost:5432/outbox_inventory_db   # port 5433 — separate DB from Order Service
     username: postgres
     password: postgres
     driver-class-name: org.postgresql.Driver

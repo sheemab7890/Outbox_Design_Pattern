@@ -1,16 +1,10 @@
-package com.sheemab.inventory_service.evetns;
-
+package org.example.events;
 
 
 import lombok.*;
-
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
-/**
- * Consumed from Kafka topic "order.created".
- * Produced by Order Service — we just need to deserialize it here.
- */
 @Data
 @Builder
 @NoArgsConstructor

@@ -2,7 +2,7 @@ package com.sheemab.inventory_service.consumer;
 
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.sheemab.inventory_service.evetns.OrderCreatedEvent;
+import org.example.events.OrderCreatedEvent;
 import com.sheemab.inventory_service.service.InventoryService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;

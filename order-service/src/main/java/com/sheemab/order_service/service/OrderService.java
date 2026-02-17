@@ -3,10 +3,10 @@ package com.sheemab.order_service.service;
 
 import com.sheemab.order_service.entity.Order;
 import com.sheemab.order_service.enums.OrderStatus;
-import com.sheemab.order_service.events.OrderCreatedEvent;
 import com.sheemab.order_service.repository.OrderRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.example.events.OrderCreatedEvent;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

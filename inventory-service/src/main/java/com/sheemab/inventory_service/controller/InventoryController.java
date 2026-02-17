@@ -1,13 +1,11 @@
 package com.sheemab.inventory_service.controller;
 
 
+import com.sheemab.inventory_service.dto.StockRequest;
 import com.sheemab.inventory_service.entity.Inventory;
 import com.sheemab.inventory_service.entity.InventoryReservation;
 import com.sheemab.inventory_service.service.InventoryService;
 import jakarta.validation.Valid;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.Positive;
-import lombok.Data;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

@@ -3,7 +3,7 @@ package com.sheemab.inventory_service.service;
 
 import com.sheemab.inventory_service.entity.Inventory;
 import com.sheemab.inventory_service.entity.InventoryReservation;
-import com.sheemab.inventory_service.evetns.InventoryReservedEvent;
+import org.example.events.InventoryReservedEvent;
 import com.sheemab.inventory_service.repository.InventoryRepository;
 import com.sheemab.inventory_service.repository.InventoryReservationRepository;
 import lombok.RequiredArgsConstructor;
